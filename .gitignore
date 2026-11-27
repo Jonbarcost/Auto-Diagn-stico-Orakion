@@ -1,0 +1,6 @@
+node_modules/
+dist/
+relatorios/
+*.log
+.DS_Store
+certs/

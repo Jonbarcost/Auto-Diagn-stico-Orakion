@@ -1,0 +1,21 @@
+{
+  "name": "orakion-auto-diagnostic",
+  "version": "0.1.0",
+  "description": "ORAKION AUTO DIAGNOSTIC — plataforma de diagnóstico automotivo OBD-II (ELM327) fundamentada em evidências",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/protocol.test.mjs test/integration.test.mjs test/lab.test.mjs",
+    "test:lab": "node --test test/lab.test.mjs",
+    "test:e2e": "node --test test/e2e.test.mjs",
+    "test:all": "node --test test/*.test.mjs",
+    "build": "node tools/build.mjs",
+    "bridge": "node bridge/orakion-bridge.mjs",
+    "bridge:demo": "node bridge/orakion-bridge.mjs --sim compass_koeo --code 123456",
+    "cli": "node tools/orakion-cli.mjs",
+    "lab:list": "node tools/lab-list.mjs",
+    "package": "node tools/package.mjs"
+  },
+  "optionalDependencies": {}
+}

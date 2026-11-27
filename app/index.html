@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#071226">
+<meta name="description" content="ORAKION AUTO DIAGNOSTIC — diagnóstico automotivo OBD-II fundamentado em evidências">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>ORAKION COMMAND — Auto Diagnostic</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="envbar" class="envbar" hidden></div>
+<header class="top">
+  <button id="menuBtn" class="iconbtn" aria-label="Menu">☰</button>
+  <div class="brand"><span class="logo">◆</span><div><b>ORAKION</b> <span>COMMAND</span><small>Auto Diagnostic</small></div></div>
+  <div class="conn" id="connStatus"><span class="dot off"></span><span>Desconectado</span></div>
+</header>
+<div class="layout">
+  <nav id="nav" class="nav" aria-label="Navegação"></nav>
+  <main id="view" class="view" tabindex="-1"></main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<noscript>Esta aplicação requer JavaScript.</noscript>
+<script type="module" src="ui/app.js"></script>
+</body>
+</html>
